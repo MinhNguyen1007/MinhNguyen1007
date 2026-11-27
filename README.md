@@ -15,8 +15,6 @@ Final-year **Data Science** student at the Industrial University of Ho Chi Minh 
 | [Multi-Agent Content Generation](https://github.com/MinhNguyen1007/Agent-based-Content-Generation) (team) | LangGraph agents that research, write, edit, fact-check and SEO-optimize long-form content | LangGraph, LangChain, Django, Celery, Redis |
 | [Food Recommendation System](https://github.com/MinhNguyen1007/food-recommendation-system) (team) | Hybrid recommender that suggests dishes from a user's likes and what similar users enjoyed | Python |
 
-Team projects were built together with [Nguyễn Ngọc Lân](https://github.com/wsunicorn); the original repositories are on his account.
-
 ### Tech stack
 
 - **Languages:** Python, SQL
