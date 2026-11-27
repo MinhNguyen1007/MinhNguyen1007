@@ -18,4 +18,14 @@ I aim to grow into an AI/ML Engineer who builds dependable LLM and machine learn
 - **Deep learning and financial ML:** interpretable deep learning, financial sentiment analysis
 - **Web applications:** small full-stack apps that put models and data in front of users
 
+### Tech stack
+
+- **Programming:** Python, SQL
+- **ML & Deep Learning:** Scikit-learn, XGBoost, PyTorch, TensorFlow/Keras, Hugging Face, Pandas, NumPy
+- **NLP & LLM:** Fine-tuning, RAG, LLM Agents (LangGraph, LangChain), Ollama, Model Quantization
+- **MLOps & Data Pipelines:** MLflow, Airflow, Kafka, Docker, GitHub Actions, Prometheus, Grafana
+- **Backend & Databases:** FastAPI, Django, Celery, Redis, PostgreSQL, pgvector
+- **Cloud:** Google Cloud Platform (GCP), Firebase, AWS (EC2, Bedrock)
+- **Tools:** Git, Kaggle, Google Colab
+
 [LinkedIn](https://www.linkedin.com/in/minh-nguyen-tan)
