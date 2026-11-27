@@ -1,10 +1,11 @@
-## Hi, I'm Nguyen Tan Minh
+## Hi, I'm Minh
 
-Final-year **Data Science** student at the Industrial University of Ho Chi Minh City (IUH) and aspiring **AI/ML Engineer**. I build end-to-end AI systems, from data processing and model training to API deployment and automated retraining.
+I'm a Data Science student at the Industrial University of Ho Chi Minh City (IUH). I enjoy taking an idea all the way from a notebook to something that actually runs: training a model, wrapping it in an API, and keeping it healthy once real data starts flowing in.
 
-- Currently working on **ViHalluLens**, hallucination detection for Vietnamese RAG systems using an LLM's internal attention signals
-- Co-author of a research paper on financial sentiment analysis at **ICATSD 2026**
-- Looking for an **AI/ML Engineer Internship**
+- Lately I've been digging into how LLMs use retrieved context, and how to tell when they make things up
+- I like building with LLM agents and RAG, and playing with streaming pipelines and MLOps tooling
+- Co-authored a paper on financial sentiment analysis (ICATSD 2026)
+- Always happy to chat about RAG, LLM agents and MLOps
 
 ### Featured projects
 
@@ -15,7 +16,7 @@ Final-year **Data Science** student at the Industrial University of Ho Chi Minh 
 | [Multi-Agent Content Generation](https://github.com/MinhNguyen1007/Agent-based-Content-Generation) (team) | LangGraph agents that research, write, edit, fact-check and SEO-optimize long-form content | LangGraph, LangChain, Django, Celery, Redis |
 | [Food Recommendation System](https://github.com/MinhNguyen1007/food-recommendation-system) (team) | Hybrid recommender that suggests dishes from a user's likes and what similar users enjoyed | Python |
 
-### Tech stack
+### Tech I've worked with
 
 - **Languages:** Python, SQL
 - **ML & Deep Learning:** PyTorch, TensorFlow/Keras, Scikit-learn, XGBoost, Hugging Face
@@ -24,6 +25,6 @@ Final-year **Data Science** student at the Industrial University of Ho Chi Minh 
 - **Backend & Databases:** FastAPI, Django, Celery, Redis, PostgreSQL, pgvector
 - **Cloud:** Google Cloud Platform (GCP), Firebase, AWS (EC2, Bedrock)
 
-### Contact
+### Find me on
 
 [LinkedIn](https://www.linkedin.com/in/minh-nguyen-tan)
