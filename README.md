@@ -16,7 +16,7 @@ Ho Chi Minh City, Vietnam · [minhnguyen10072004@gmail.com](mailto:minhnguyen100
 
 ### Publications
 
-Co-author, *Financial Sentiment Analysis with Market Impact Evaluation Using Performance Indicator-Aware Sentiment Features*, The 3rd International Conference on Advanced Technology & Sustainable Development (ICATSD 2026), 10/2026.
+Co-author, *Financial Sentiment Analysis with Market Impact Evaluation Using Performance Indicator-Aware Sentiment Features*, The 3rd International Conference on Advanced Technology & Sustainable Development (ICATSD 2026), Ho Chi Minh City, 10/2026. Accepted and presented ([certificate](certificates/ICATSD2026_Certificate_NguyenTanMinh.pdf)).
 
 ### Technical Skills
 
