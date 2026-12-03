@@ -1,45 +1,25 @@
-## Hi, I'm Nguyen Tan Minh 👋
+## Nguyen Tan Minh
 
-**AI Engineer** focused on LLM applications: Retrieval-Augmented Generation (RAG), AI agents and hallucination detection. I build RAG pipelines and multi-agent systems end to end, from evaluation to API deployment.
+Final-year Data Science student at the Industrial University of Ho Chi Minh City (IUH), GPA 3.32/4.0.
+I work mainly on LLM applications: RAG, AI agents, and detecting hallucinations in RAG answers. I also care about the MLOps side, getting models served, monitored and retrained.
+Looking for a full-time AI/ML Engineer role from December 2026.
 
-📌 **Available for full-time roles from December 2026.**
+Email: [minhnguyen10072004@gmail.com](mailto:minhnguyen10072004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguyen-minh-658272359)
 
-📧 **Email:** [minhnguyen10072004@gmail.com](mailto:minhnguyen10072004@gmail.com) · 💼 **LinkedIn:** [nguyen-minh-658272359](https://www.linkedin.com/in/nguyen-minh-658272359)
+### Projects
 
----
-
-### 🚀 Featured projects
-
-| Project | What it does | Key results | Tech |
+| Project | What it does | Results | Stack |
 |---|---|---|---|
-| [**ViHalluLens**](https://github.com/MinhNguyen1007/vihallulens)<br><sub>Bachelor's thesis · 2-person team · 07/2026 – 12/2026</sub> | Detects hallucinations in Vietnamese RAG systems from the LLM's internal attention signals, using a chunk-aware lookback ratio over each retrieved context chunk. | **0.757 macro-F1**, benchmarked against fine-tuned PhoBERT, XLM-R and an LLM judge. Deployed as a REST API with a web demo and a BM25-based RAG pipeline. | PyTorch, Hugging Face, Qwen2.5-7B (4-bit), FastAPI, Docker |
-| [**Multi-Agent Content Generation**](https://github.com/MinhNguyen1007/Agent-based-Content-Generation)<br><sub>Academic project · 2-person team · 01/2026 – 04/2026</sub> | LangGraph multi-agent system for long-form content, with agents for research, writing, editing, fact-checking and SEO, plus QA revision loops. | LLM routing across local (Ollama) and cloud (Gemini) models; asynchronous agent jobs with real-time progress streaming via WebSockets. | LangGraph, LangChain, Gemini, Ollama, Django, Celery, Redis, PostgreSQL, Docker |
-| [**Remote Patient Monitoring (Streaming MLOps)**](https://github.com/MinhNguyen1007/Remote-patient-monitoring-system-using-Streaming-MLOps)<br><sub>Academic project · 2-person team · 01/2026 – 04/2026</sub> | Real-time pipeline streaming ICU vital signs (MIMIC-III) through Kafka to forecast patient deterioration and detect abnormal vital-sign patterns. | **AUROC 0.836** for 4-hour-ahead deterioration forecasting (Random Forest); LSTM-Autoencoder anomaly detection; automated drift detection and retraining. | Kafka, Airflow, MLflow, Scikit-learn, TensorFlow/Keras, FastAPI, PostgreSQL, Prometheus, Grafana, AWS EC2 |
+| [**ViHalluLens**](https://github.com/MinhNguyen1007/vihallulens)<br><sub>Bachelor's thesis, team of 2</sub> | Detects hallucinations in Vietnamese RAG answers from the attention of Qwen2.5-7B on each retrieved chunk (chunk-aware lookback ratio), then classifies them as faithful, intrinsic or extrinsic with a small linear model. No fine-tuning of the LLM. | 0.757 macro-F1 on ViHallu with 579 trainable parameters, on par with fine-tuned PhoBERT (0.749) and close to XLM-R large (0.776); a Gemini judge got 0.664. Best calibration of all methods tested (ECE 0.044). Served as a REST API with a web demo and a small BM25 RAG pipeline. | PyTorch, Hugging Face, scikit-learn, FastAPI, Docker |
+| [**Multi-Agent Content Generation**](https://github.com/MinhNguyen1007/Agent-based-Content-Generation)<br><sub>Course project, team of 2</sub> | Django app where LangGraph agents research a topic, build an outline (the user can approve it first), write sections in parallel, then edit, fact-check, optimize SEO and run QA, sending the draft back for revision if it fails. | Switches between local (Ollama) and cloud (Gemini) models. Jobs run in Celery, progress is streamed live to the dashboard over WebSocket, output exports to Markdown, HTML or DOCX. | LangGraph, LangChain, Django, Celery, Redis, PostgreSQL |
+| [**Remote Patient Monitoring**](https://github.com/MinhNguyen1007/Remote-patient-monitoring-system-using-Streaming-MLOps)<br><sub>Course project, team of 2</sub> | Streams ICU vital signs (MIMIC-III) through Kafka, forecasts deterioration 4 hours ahead, flags abnormal patterns with an LSTM autoencoder and sends alerts to the assigned doctor or nurse. Airflow detects drift and retrains; a new model goes live only if it passes a quality gate. | Risk model: AUROC 0.836, recall 0.79 on critical cases (15 held-out patients). Anomaly model: AUROC 0.864 on injected anomalies. End-to-end latency p95 1.3–1.6 s with 20 patients. | Kafka, Airflow, MLflow, scikit-learn, TensorFlow, FastAPI, React, Prometheus, Grafana, AWS EC2 |
+| [**Sparse MLP for VN30**](https://github.com/MinhNguyen1007/Sparse-deep-learning-for-alpha-interpretability) | Predicts 5-day returns for VN30 stocks and compares a dense MLP with an L1-regularized one to see which technical indicators the model relies on. Streamlit app for prediction and backtesting. | The sparse model drops 59% of its weights with the same RMSE (0.056) and a slightly higher IC (0.065 vs 0.056). | PyTorch, SHAP, Streamlit |
+| [**Churn Prediction MLOps**](https://github.com/MinhNguyen1007/MLOps-End-to-End-Customer-Churn-Prediction-System) | MLOps practice on the AIO2025 course template (DVC, Feast, MLflow, XGBoost, FastAPI). | Added GitHub Actions workflows that build the API and UI images, push them to GHCR and deploy over SSH. | GitHub Actions, Docker |
 
-### 🧪 Other projects
+### Research
 
-| Project | What it does | Tech |
-|---|---|---|
-| [MLOps Customer Churn Prediction](https://github.com/MinhNguyen1007/MLOps-End-to-End-Customer-Churn-Prediction-System) | End-to-end MLOps system for churn prediction: data versioning, feature store, experiment tracking and model serving. | XGBoost, DVC, Feast, MLflow, FastAPI, Kafka, Airflow, Kubernetes |
-| [Sparse Deep Learning for Alpha Interpretability](https://github.com/MinhNguyen1007/Sparse-deep-learning-for-alpha-interpretability) | Predicts 5-day forward returns on VN30 stocks and compares a dense MLP with an L1-sparse MLP for interpretability, with a Streamlit dashboard and backtest. | PyTorch, Pandas, Streamlit |
-| [Recommendation System](https://github.com/MinhNguyen1007/Recommendation-system-for-optimizing-user-experience) | Product recommendation and RFM-based customer analysis to improve user experience. | Python, Pandas, Scikit-learn |
+Co-author, *Financial Sentiment Analysis with Market Impact Evaluation Using Performance Indicator-Aware Sentiment Features*, ICATSD 2026 (The 3rd International Conference on Advanced Technology & Sustainable Development), 10/2026.
 
-### 📄 Research
+### Tools I use
 
-**Co-author** — *Financial Sentiment Analysis with Market Impact Evaluation Using Performance Indicator-Aware Sentiment Features*, The 3rd International Conference on Advanced Technology & Sustainable Development (**ICATSD 2026**), 10/2026.
-
-### 🛠️ Tech stack
-
-- **LLM & RAG:** RAG, AI Agents (LangGraph, LangChain), LLM APIs (Gemini), Ollama, Fine-tuning, Model Quantization
-- **ML & Deep Learning:** PyTorch, TensorFlow/Keras, Hugging Face, Scikit-learn, XGBoost, Pandas, NumPy
-- **Engineering:** Python, SQL, FastAPI, Django, Celery, Redis, PostgreSQL, pgvector, Docker
-- **MLOps & Data:** MLflow, Airflow, Kafka, GitHub Actions, Prometheus, Grafana
-- **Cloud & Tools:** AWS (EC2, Bedrock), GCP, Firebase, Git, Kaggle, Google Colab
-
-### 🎓 Education
-
-**Industrial University of Ho Chi Minh City (IUH)** — Data Science, 2022 – Present · GPA 3.32/4.0 · Academic Encouragement Scholarship (4 semesters)
-
----
-
-📫 Open to AI/ML Engineer opportunities — reach me at **[minhnguyen10072004@gmail.com](mailto:minhnguyen10072004@gmail.com)**.
+Python, SQL, PyTorch, Hugging Face, LangGraph, LangChain, Gemini API, Ollama, FastAPI, Django, PostgreSQL, Redis, Docker, Kafka, Airflow, MLflow, AWS EC2
