@@ -2,7 +2,7 @@
 
 AI Engineer focused on making LLM applications more reliable: building RAG and multi-agent systems, and detecting when a model answers beyond its retrieved context. Final-year Data Science student at the Industrial University of Ho Chi Minh City (IUH). Available full-time from December 2026.
 
-Ho Chi Minh City, Vietnam · [minhnguyen10072004@gmail.com](mailto:minhnguyen10072004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguyen-minh-658272359)
+Ho Chi Minh City, Vietnam · [minhnguyen10072004@gmail.com](mailto:minhnguyen10072004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguyen-tan-minh)
 
 ### Projects
 
