@@ -1,6 +1,6 @@
 ## Nguyen Tan Minh
 
-Final-year Data Science student at the Industrial University of Ho Chi Minh City (IUH), GPA 3.32/4.0.
+Final-year Data Science student at the Industrial University of Ho Chi Minh City (IUH), GPA 3.34/4.0.
 I work mainly on LLM applications: RAG, AI agents, and detecting hallucinations in RAG answers. I also care about the MLOps side, getting models served, monitored and retrained.
 Looking for a full-time AI/ML Engineer role from December 2026.
 
@@ -20,6 +20,10 @@ Email: [minhnguyen10072004@gmail.com](mailto:minhnguyen10072004@gmail.com) · [L
 
 Co-author, *Financial Sentiment Analysis with Market Impact Evaluation Using Performance Indicator-Aware Sentiment Features*, ICATSD 2026 (The 3rd International Conference on Advanced Technology & Sustainable Development), 10/2026.
 
-### Tools I use
+### Skills
 
-Python, SQL, PyTorch, Hugging Face, LangGraph, LangChain, Gemini API, Ollama, FastAPI, Django, PostgreSQL, Redis, Docker, Kafka, Airflow, MLflow, AWS EC2
+- **Languages:** Python, SQL
+- **LLM & NLP:** RAG, AI agents (LangGraph, LangChain), Hugging Face Transformers, fine-tuning, Gemini API, Ollama
+- **Machine learning:** PyTorch, TensorFlow/Keras, scikit-learn
+- **Backend & databases:** FastAPI, Django, PostgreSQL, Redis
+- **MLOps & data:** Docker, MLflow, Airflow, Kafka, Prometheus, Grafana, AWS EC2
